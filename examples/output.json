@@ -1,0 +1,26 @@
+{
+  "state": "completed",
+  "result": {
+    "idempotency_key": "20a63d725038164a6aeb61cf184ed7489cf402b3c3e060341547c5406accd3c4",
+    "order": "DEMO-104",
+    "replacement": "prepared"
+  },
+  "events": [
+    {
+      "state": "pending",
+      "actor": "agent"
+    },
+    {
+      "state": "approved",
+      "actor": "demo-reviewer"
+    },
+    {
+      "state": "running",
+      "actor": "runner"
+    },
+    {
+      "state": "completed",
+      "actor": "runner"
+    }
+  ]
+}
